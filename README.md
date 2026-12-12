@@ -102,7 +102,13 @@ PokéWeb is available in English, French, and Japanese. Use the language switche
 
 ![PokéWeb displayed in another language](public/images/translate.png)
 
-Watch a video explaining how internationalisation was implemented: [Make Your React App Multilingual in 1 Minute 🌏 (Square)](https://youtube.com/shorts/OQ3P1w3o07M?feature=share)
+### Watch: Make Your React App Multilingual in 1 Minute 🌏
+
+**[▶ Square Video ](https://youtube.com/shorts/OQ3P1w3o07M?feature=share)** | **[ ▶ Vertical Video](https://youtube.com/shorts/3lAf02SUsEI)**
+
+### Presentation Slides
+
+**[View Slides (PDF)](docs/Web_Dev_M4_Presentation_Slides.pdf)**
 
 ## Testing
 
